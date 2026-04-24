@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/chatify-demo/static/css/main.46ae9e1a.css",
+    "main.js": "/chatify-demo/static/js/main.83d845dc.js",
+    "static/media/computers.png": "/chatify-demo/static/media/computers.652c412403c035815bc3.png",
+    "index.html": "/chatify-demo/index.html",
+    "main.46ae9e1a.css.map": "/chatify-demo/static/css/main.46ae9e1a.css.map",
+    "main.83d845dc.js.map": "/chatify-demo/static/js/main.83d845dc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.46ae9e1a.css",
+    "static/js/main.83d845dc.js"
+  ]
+}
